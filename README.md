@@ -1,4 +1,4 @@
-# Background Pad 0.1.1 for College Football 27
+# Background Pad 0.1.2 for College Football 27
 
 **The game keeps running while you use the computer.**
 
@@ -12,10 +12,9 @@ For the PC version, and you need the MMC Mod Manager, because that is what loads
 
 **[Download the latest version](https://github.com/sdmart3/background-pad-releases/releases/latest)**
 
-> **Status:** this has been tested in a real game. In a live game covered by another window, the game kept playing and
-> the controller kept driving it. That test was on an October 2026 version of the game; nothing in this tool depends
-> on the game's version, but the live test has not been repeated on a newer one. It changes no game files and no save
-> data. This is its first release, so save your game before you first try it.
+> **Status:** this has been tested in a real game on the December 2026 version of the game. With another window in
+> front of it, the game kept playing and the controller kept driving it. It changes no game files and no save data.
+> It is still new, though, so save your game before you first try it.
 
 ## What's in the download
 
